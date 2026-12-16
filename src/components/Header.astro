@@ -1,6 +1,7 @@
 ---
 import { SITE_TITLE } from '../consts';
 import HeaderLink from './HeaderLink.astro';
+import WritingsWindow from "./writings/WritingsWindow.tsx";
 ---
 
 <header>
@@ -10,9 +11,10 @@ import HeaderLink from './HeaderLink.astro';
 		</h2>
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
-			<HeaderLink href="/blog">Blog</HeaderLink>
+			<HeaderLink href="/writings">Writings</HeaderLink>
 			<HeaderLink href="/about">About</HeaderLink>
 		</div>
+		<WritingsWindow client:load />
 		<div class="social-links">
 			<a href="https://m.webtoo.ls/@astro" target="_blank">
 				<span class="sr-only">Follow Astro on Mastodon</span>
